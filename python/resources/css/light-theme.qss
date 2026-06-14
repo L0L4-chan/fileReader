@@ -1,0 +1,8 @@
+QMainWindow {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+QMenuBar, QToolBar, QStatusBar {
+    background-color: #f0f0f0;
+    color: #1a1a1a;
+}
